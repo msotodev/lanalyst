@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Lanalyst.Application/Lanalyst.Application.csproj" />
+    <Project Path="src/Lanalyst.Domain/Lanalyst.Domain.csproj" />
+    <Project Path="src/Lanalyst.Infrastructure/Lanalyst.Infrastructure.csproj" />
+    <Project Path="src/Lanalyst.Mobile/Lanalyst.Mobile.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Lanalyst.Tests/Lanalyst.Tests.csproj" />
+  </Folder>
+</Solution>
