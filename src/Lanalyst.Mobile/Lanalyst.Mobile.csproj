@@ -76,4 +76,16 @@
 	  <ProjectReference Include="..\Lanalyst.Infrastructure\Lanalyst.Infrastructure.csproj" />
 	</ItemGroup>
 
+	<ItemGroup>
+	  <Compile Update="Resources\Styles\IconStyles.xaml.cs">
+	    <DependentUpon>IconStyles.xaml</DependentUpon>
+	  </Compile>
+	</ItemGroup>
+
+	<ItemGroup>
+	  <MauiXaml Update="Resources\Styles\IconStyles.xaml">
+	    <Generator>MSBuild:Compile</Generator>
+	  </MauiXaml>
+	</ItemGroup>
+
 </Project>

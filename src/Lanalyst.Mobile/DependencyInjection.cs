@@ -1,7 +1,9 @@
+using EssentialLayer.SQLite;
 using Lanalyst.Application.Interfaces.Providers;
 using Lanalyst.Mobile.Components.Pages;
 using Lanalyst.Mobile.Providers;
 using Lanalyst.Mobile.ViewModels;
+using static Lanalyst.Infrastructure.Constant.DefaultConstant;
 
 namespace Lanalyst.Mobile
 {
@@ -11,6 +13,14 @@ namespace Lanalyst.Mobile
 			this IServiceCollection services
 		)
 		{
+			services.AddSQLiteInstance(
+				DB_CLIENT,
+				databasePathFactory: provider =>
+				{
+					return Path.Combine(FileSystem.AppDataDirectory, $"{DB_CLIENT}.db3");
+				}
+			);
+
 			// Providers
 			services.AddTransient<IResourceFileProvider, ResourceFileProvider>();
 

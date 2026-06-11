@@ -1,0 +1,329 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xaml-comp compile="true" ?>
+<ResourceDictionary x:Class="HandHeld.Mobile.Resources.Themes.IconTheme"
+					xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+					xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+					xmlns:icon="clr-namespace:Lanalyst.Mobile.Constants">
+
+	<!--  Constantes  -->
+	<x:String x:Key="material-icons-font">MaterialIconsRegular</x:String>
+
+	<x:Double x:Key="icon-size-small">15</x:Double>
+	<x:Double x:Key="icon-size-default">20</x:Double>
+	<x:Double x:Key="icon-size-medium">25</x:Double>
+	<x:Double x:Key="icon-size-large">30</x:Double>
+	<x:Double x:Key="icon-size-xlarge">45</x:Double>
+	<x:Double x:Key="icon-size-xxlarge">65</x:Double>
+
+	<FontImageSource x:Key="user-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Person_2}"
+					 Size="{StaticResource icon-size-default}"
+					 Color="{AppThemeBinding Dark={StaticResource White},
+											 Light={DynamicResource Primary}}" />
+
+	<FontImageSource x:Key="person-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Person}"
+					 Size="{StaticResource icon-size-default}"
+					 Color="{StaticResource White}" />
+
+	<FontImageSource x:Key="password-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Lock}"
+					 Size="{StaticResource icon-size-default}"
+					 Color="{StaticResource White}" />
+
+	<FontImageSource x:Key="add-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Add}"
+					 Size="{StaticResource icon-size-default}"
+					 Color="White" />
+
+	<FontImageSource x:Key="remove-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Remove}"
+					 Size="{StaticResource icon-size-default}"
+					 Color="White" />
+
+	<FontImageSource x:Key="add-icon-large"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Add}"
+					 Size="{StaticResource icon-size-large}"
+					 Color="{AppThemeBinding Dark={StaticResource White},
+											 Light={DynamicResource Primary}}" />
+
+	<FontImageSource x:Key="settings-icon-medium"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Settings}"
+					 Size="{StaticResource icon-size-medium}"
+					 Color="{AppThemeBinding Dark={StaticResource White},
+											 Light={DynamicResource Primary}}" />
+
+	<FontImageSource x:Key="logout-icon-medium"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Logout}"
+					 Size="{StaticResource icon-size-medium}"
+					 Color="{AppThemeBinding Dark={StaticResource White},
+											 Light={DynamicResource Primary}}" />
+
+	<FontImageSource x:Key="close-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Close}"
+					 Size="{StaticResource icon-size-small}"
+					 Color="{AppThemeBinding Dark={StaticResource White},
+											 Light={DynamicResource Primary}}" />
+
+	<FontImageSource x:Key="beenhere-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Beenhere}"
+					 Size="{StaticResource icon-size-default}"
+					 Color="DarkGreen" />
+
+	<FontImageSource x:Key="bookmark-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Bookmark}"
+					 Size="{StaticResource icon-size-default}"
+					 Color="{AppThemeBinding Dark={StaticResource White},
+											 Light={DynamicResource Primary}}" />
+
+	<FontImageSource x:Key="bookmark-add-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Bookmark_add}"
+					 Size="{StaticResource icon-size-default}"
+					 Color="{AppThemeBinding Dark={StaticResource White},
+											 Light={DynamicResource Primary}}" />
+
+	<FontImageSource x:Key="search-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Search}"
+					 Size="{StaticResource icon-size-small}"
+					 Color="{AppThemeBinding Dark={StaticResource White},
+											 Light={DynamicResource Primary}}" />
+
+	<FontImageSource x:Key="location-on-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Location_on}"
+					 Size="{StaticResource icon-size-large}"
+					 Color="{DynamicResource Primary}" />
+
+	<FontImageSource x:Key="camera-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Camera}"
+					 Size="{StaticResource icon-size-large}"
+					 Color="{AppThemeBinding Dark={StaticResource White},
+											 Light={DynamicResource Primary}}" />
+
+	<FontImageSource x:Key="upload-file-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Add_a_photo}"
+					 Size="{StaticResource icon-size-large}"
+					 Color="{AppThemeBinding Dark={StaticResource White},
+											 Light={DynamicResource Primary}}" />
+
+	<FontImageSource x:Key="empty-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Hide_image}"
+					 Size="{StaticResource icon-size-large}"
+					 Color="{AppThemeBinding Dark={StaticResource White},
+											 Light={DynamicResource Primary}}" />
+
+	<FontImageSource x:Key="clear-all-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Delete}"
+					 Size="{StaticResource icon-size-medium}"
+					 Color="White" />
+
+	<FontImageSource x:Key="undo-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Undo}"
+					 Size="{StaticResource icon-size-default}"
+					 Color="{DynamicResource Primary}" />
+
+	<FontImageSource x:Key="redo-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Redo}"
+					 Size="{StaticResource icon-size-default}"
+					 Color="{DynamicResource Primary}" />
+
+	<FontImageSource x:Key="local-police-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Local_police}"
+					 Size="{StaticResource icon-size-large}"
+					 Color="{AppThemeBinding Dark={StaticResource White},
+											 Light={DynamicResource Primary}}" />
+
+	<FontImageSource x:Key="refresh-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Refresh}"
+					 Size="{StaticResource icon-size-medium}"
+					 Color="White" />
+
+	<FontImageSource x:Key="bluetooth-connected-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Bluetooth_connected}"
+					 Size="{StaticResource icon-size-medium}"
+					 Color="{AppThemeBinding Dark={StaticResource White},
+											 Light={DynamicResource Primary}}" />
+
+	<FontImageSource x:Key="print-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Print}"
+					 Size="{StaticResource icon-size-medium}"
+					 Color="{AppThemeBinding Dark={StaticResource White},
+											 Light={DynamicResource Primary}}" />
+
+	<FontImageSource x:Key="payment-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Payment}"
+					 Size="{StaticResource icon-size-medium}"
+					 Color="{AppThemeBinding Dark={StaticResource White},
+											 Light={DynamicResource Primary}}" />
+
+	<FontImageSource x:Key="visibility-on-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Visibility}"
+					 Size="{StaticResource icon-size-default}"
+					 Color="{StaticResource White}" />
+
+	<FontImageSource x:Key="visibility-off-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Visibility_off}"
+					 Size="{StaticResource icon-size-default}"
+					 Color="{StaticResource White}" />
+
+	<FontImageSource x:Key="new-traffic-violation-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Document_scanner}"
+					 Size="{StaticResource icon-size-xlarge}"
+					 Color="{AppThemeBinding Dark={StaticResource White},
+											 Light={DynamicResource Primary}}" />
+
+	<FontImageSource x:Key="settings-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Settings}"
+					 Size="{StaticResource icon-size-xlarge}"
+					 Color="{AppThemeBinding Dark={StaticResource White},
+											 Light={DynamicResource Primary}}" />
+
+	<FontImageSource x:Key="about-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Info}"
+					 Size="{StaticResource icon-size-xlarge}"
+					 Color="{AppThemeBinding Dark={StaticResource White},
+											 Light={DynamicResource Primary}}" />
+
+	<FontImageSource x:Key="rulement-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Rule}"
+					 Size="{StaticResource icon-size-xlarge}"
+					 Color="{AppThemeBinding Dark={StaticResource White},
+											 Light={DynamicResource Primary}}" />
+
+	<FontImageSource x:Key="my-traffic-violations-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.My_library_books}"
+					 Size="{StaticResource icon-size-xlarge}"
+					 Color="{AppThemeBinding Dark={StaticResource White},
+											 Light={DynamicResource Primary}}" />
+
+	<FontImageSource x:Key="more-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.More}"
+					 Size="{StaticResource icon-size-xlarge}"
+					 Color="{AppThemeBinding Dark={StaticResource White},
+											 Light={DynamicResource Primary}}" />
+
+	<FontImageSource x:Key="total-traffic-violation-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Car_crash}"
+					 Size="{StaticResource icon-size-small}"
+					 Color="{AppThemeBinding Dark={StaticResource White},
+											 Light={DynamicResource Primary}}" />
+
+	<FontImageSource x:Key="payed-traffic-violation-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Payment}"
+					 Size="{StaticResource icon-size-small}"
+					 Color="DarkGreen" />
+
+	<FontImageSource x:Key="pending-traffic-violation-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Sync}"
+					 Size="{StaticResource icon-size-small}"
+					 Color="OrangeRed" />
+
+	<FontImageSource x:Key="my-location-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.My_location}"
+					 Size="24"
+					 Color="#5F6368" />
+
+	<FontImageSource x:Key="dark-mode-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Dark_mode}"
+					 Size="{StaticResource icon-size-medium}"
+					 Color="{StaticResource White}" />
+
+	<FontImageSource x:Key="light-mode-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Light_mode}"
+					 Size="{StaticResource icon-size-medium}"
+					 Color="{StaticResource White}" />
+
+	<FontImageSource x:Key="shield-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Shield}"
+					 Size="{StaticResource icon-size-large}"
+					 Color="{AppThemeBinding Dark={StaticResource White},
+											 Light={DynamicResource Primary}}" />
+
+	<FontImageSource x:Key="users-menu-item-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Group}"
+					 Size="{StaticResource icon-size-xlarge}"
+					 Color="{AppThemeBinding Dark={StaticResource White},
+											 Light={DynamicResource Primary}}" />
+
+	<FontImageSource x:Key="devices-item-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Mobile_friendly}"
+					 Size="{StaticResource icon-size-xlarge}"
+					 Color="{AppThemeBinding Dark={StaticResource White},
+											 Light={DynamicResource Primary}}" />
+
+	<FontImageSource x:Key="create-user-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Person_add}"
+					 Size="{StaticResource icon-size-large}"
+					 Color="{AppThemeBinding Dark={StaticResource White},
+											 Light={DynamicResource Primary}}" />
+
+	<FontImageSource x:Key="reactive-user-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Person_off}"
+					 Size="{StaticResource icon-size-medium}"
+					 Color="{AppThemeBinding Dark={StaticResource White},
+											 Light={DynamicResource Primary}}" />
+
+	<FontImageSource x:Key="active-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Toggle_on}"
+					 Size="{StaticResource icon-size-medium}"
+					 Color="{AppThemeBinding Dark={StaticResource White},
+											 Light={DynamicResource Primary}}" />
+
+	<FontImageSource x:Key="device-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.Phone_android}"
+					 Size="{StaticResource icon-size-default}"
+					 Color="{AppThemeBinding Dark={StaticResource White},
+											 Light={DynamicResource Primary}}" />
+
+	<FontImageSource x:Key="more-actions-icon"
+					 FontFamily="{StaticResource material-icons-font}"
+					 Glyph="{Static icon:IconFontConstant.More_horiz}"
+					 Size="{StaticResource icon-size-default}"
+					 Color="{AppThemeBinding Dark={StaticResource White},
+											 Light={DynamicResource Primary}}" />
+</ResourceDictionary>
