@@ -1,24 +1,33 @@
-﻿using Microsoft.Extensions.Logging;
+﻿using CommunityToolkit.Maui;
+using Lanalyst.Infrastructure;
+using Microsoft.Extensions.Logging;
 
-namespace Lanalyst.Mobile;
-
-public static class MauiProgram
+namespace Lanalyst.Mobile
 {
-	public static MauiApp CreateMauiApp()
+	public static class MauiProgram
 	{
-		var builder = MauiApp.CreateBuilder();
-		builder
-			.UseMauiApp<App>()
-			.ConfigureFonts(fonts =>
-			{
-				fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
-				fonts.AddFont("OpenSans-Semibold.ttf", "OpenSansSemibold");
-			});
+		public static MauiApp CreateMauiApp()
+		{
+			MauiAppBuilder builder = MauiApp.CreateBuilder();
+
+			builder.UseMauiApp<App>().UseMauiCommunityToolkit().ConfigureFonts(
+				fonts =>
+				{
+					fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
+					fonts.AddFont("OpenSans-Semibold.ttf", "OpenSansSemibold");
+				}
+			);
+
+			builder.Services.AddServices();
+			builder.Services.AddInfrastructure();
+			builder.Services.AddViewModels();
+			builder.Services.AddPages();
 
 #if DEBUG
-		builder.Logging.AddDebug();
+			builder.Logging.AddDebug();
 #endif
 
-		return builder.Build();
+			return builder.Build();
+		}
 	}
 }
