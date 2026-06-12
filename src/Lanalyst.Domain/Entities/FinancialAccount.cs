@@ -1,4 +1,4 @@
-﻿using static Lanalyst.Domain.Types.AccountTypes;
+﻿using static Lanalyst.Domain.Enums.AccountTypes;
 
 namespace Lanalyst.Domain.Entities
 {

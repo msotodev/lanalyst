@@ -1,4 +1,4 @@
-﻿using static Lanalyst.Domain.Types.InstitutionTypes;
+﻿using static Lanalyst.Domain.Enums.InstitutionTypes;
 
 namespace Lanalyst.Domain.Entities
 {

@@ -1,4 +1,4 @@
-﻿namespace Lanalyst.Domain.Types
+﻿namespace Lanalyst.Domain.Enums
 {
 	public static class StatementTypes
 	{

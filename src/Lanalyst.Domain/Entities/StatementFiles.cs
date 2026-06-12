@@ -1,4 +1,4 @@
-﻿using static Lanalyst.Domain.Types.TransactionTypes;
+﻿using static Lanalyst.Domain.Enums.TransactionTypes;
 
 namespace Lanalyst.Domain.Entities
 {

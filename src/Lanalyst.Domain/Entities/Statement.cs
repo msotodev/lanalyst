@@ -1,4 +1,4 @@
-﻿using static Lanalyst.Domain.Types.StatementTypes;
+﻿using static Lanalyst.Domain.Enums.StatementTypes;
 
 namespace Lanalyst.Domain.Entities
 {
