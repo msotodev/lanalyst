@@ -5,7 +5,7 @@ using Lanalyst.Application.Interfaces.UseCases;
 namespace Lanalyst.Mobile.ViewModels
 {
 	public partial class MainPageViewModel(
-		IResetScript resetScript	
+		IResetScriptUseCase resetScript	
 	) : ObservableObject
 	{
 		[RelayCommand]

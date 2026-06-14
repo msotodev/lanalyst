@@ -2,7 +2,7 @@
 
 namespace Lanalyst.Application.Interfaces.UseCases
 {
-	public interface IResetScript
+	public interface IResetScriptUseCase
 	{
 		Task<Response> ExecuteAsync();
 	}

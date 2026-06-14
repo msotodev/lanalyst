@@ -1,12 +1,12 @@
 ﻿using EssentialLayers.Helpers.Result;
-using Lanalyst.Application.DTOs;
+using Lanalyst.Application.Commands;
 
 namespace Lanalyst.Application.Interfaces.UseCases.Statements
 {
-	public interface IImportStatement
+	public interface IImportStatementUseCase
 	{
 		Task<Response> ExecuteAsync(
-			StatementDto dto
+			ImportStatementCommand command
 		);
 	}
 }

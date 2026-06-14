@@ -5,7 +5,7 @@ namespace Lanalyst.Infrastructure.UseCases.Files
 {
 	public class ReadTextFileUseCase(
 		IResourceFileProvider provider	
-	) : IReadTextFile
+	) : IReadTextFileUseCase
 	{
 		public Task<string> ExecuteAsync(string path)
 		{

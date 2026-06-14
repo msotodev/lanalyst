@@ -1,11 +1,13 @@
 ﻿using HandHeld.Infrastructure.Localization;
 using Lanalyst.Application.Abstractions.Detection;
+using Lanalyst.Application.Abstractions.Documents;
 using Lanalyst.Application.Abstractions.Parsing;
+using Lanalyst.Application.Abstractions.Repositories;
 using Lanalyst.Application.Interfaces.UseCases;
 using Lanalyst.Application.Interfaces.UseCases.Statements;
 using Lanalyst.Application.Localization.Interfaces;
-using Lanalyst.Domain.Repositories;
 using Lanalyst.Infrastructure.Detection;
+using Lanalyst.Infrastructure.Documents;
 using Lanalyst.Infrastructure.Parsers;
 using Lanalyst.Infrastructure.Persistence.Repositories;
 using Lanalyst.Infrastructure.UseCases.Files;
@@ -31,16 +33,20 @@ namespace Lanalyst.Infrastructure
 
 			services.AddSingleton<IStatementParserRegistry, StatementParserRegistry>();
 
+			// Extractors
+			services.AddSingleton<IPdfTextExtractor, PdfPigTextExtractor>();
+
 			// Repositories
 			services.AddTransient<IFinancialAccountRepository, FinancialAccountRepository>();
+			services.AddTransient<IInstitutionRepository, InstitutionRepository>();
 			services.AddTransient<IPersonRepository, PersonRepository>();
 			services.AddTransient<IStatementRepository, StatementRepository>();
 			services.AddTransient<ITransactionRepository, TransactionRepository>();
 
 			// Uses Cases
-			services.AddTransient<IImportStatement, ImportStatementUseCase>();
-			services.AddTransient<IReadTextFile, ReadTextFileUseCase>();
-			services.AddTransient<IResetScript, ResetScriptUseCase>();
+			services.AddTransient<IImportStatementUseCase, ImportStatementUseCase>();
+			services.AddTransient<IReadTextFileUseCase, ReadTextFileUseCase>();
+			services.AddTransient<IResetScriptUseCase, ResetScriptUseCase>();
 
 			// Services
 			services.AddTransient<ILocalizationService, LocalizationService>();

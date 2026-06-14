@@ -9,8 +9,8 @@ namespace Lanalyst.Infrastructure.UseCases.Scripts
 {
 	public class ResetScriptUseCase(
 		[FromKeyedServices(DB_CLIENT)] IAsyncDatabaseService localDb,
-		IReadTextFile readTextFile
-	) : IResetScript
+		IReadTextFileUseCase readTextFile
+	) : IResetScriptUseCase
 	{
 		public async Task<Response> ExecuteAsync()
 		{
